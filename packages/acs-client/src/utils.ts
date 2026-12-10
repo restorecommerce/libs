@@ -178,7 +178,7 @@ const checkSubjectMatch = async (
 
       matchingRoleScopedInstance = resolveRoleScopedInstance.concat(
         ownershipReadResponse?.items?.flatMap((od) => od?.payload?.attributes)
-          .filter((attribute) => attribute?.id === urns.ownerIndicatoryEntity || attribute?.id === urns.ownerIndicatoryEntity)
+          .filter((attribute) => attribute?.id === urns.ownerIndicatoryEntity || attribute?.id === urns.aclIndicatoryEntity)
           .flatMap((entityAttribute) => entityAttribute?.attributes
             ?.filter((attribute) => attribute?.id === urns.ownerInstance || attribute?.id === urns.aclInstance)
             .map((instanceAttribute) => {

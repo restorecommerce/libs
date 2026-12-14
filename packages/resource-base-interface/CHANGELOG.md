@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.10.12](https://github.com/restorecommerce/resource-base-interface/compare/%40restorecommerce%2Fresource-base-interface%401.10.11...%40restorecommerce%2Fresource-base-interface%401.10.12) (2026-12-14)
+
+**Note:** Version bump only for package @restorecommerce/resource-base-interface
+
 ## [1.10.11](https://github.com/restorecommerce/resource-base-interface/compare/%40restorecommerce%2Fresource-base-interface%401.10.10...%40restorecommerce%2Fresource-base-interface%401.10.11) (2026-11-13)
 
 **Note:** Version bump only for package @restorecommerce/resource-base-interface

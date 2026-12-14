@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.5.3](https://github.com/restorecommerce/libs/compare/%40restorecommerce%2Facs-client%403.5.2...%40restorecommerce%2Facs-client%403.5.3) (2026-12-14)
+
+### Bug Fixes
+
+* **acs-client:** allow individual config for ODClient (cruical for mocking) ([035bd01](https://github.com/restorecommerce/libs/commit/035bd0187efae15dccfb3e467244e880e775c425))
+* **acs-client:** needed in case if we add a role for OD to role associations ([d318895](https://github.com/restorecommerce/libs/commit/d318895648d57faec0aeee1ca2ae7ea712dad345))
+* **node:** set node version for 'n' users ([c2606b2](https://github.com/restorecommerce/libs/commit/c2606b22959f463de6e7cff322e68a396a1478c6))
+
 ## [3.5.2](https://github.com/restorecommerce/libs/compare/%40restorecommerce%2Facs-client%403.5.1...%40restorecommerce%2Facs-client%403.5.2) (2026-11-13)
 
 ### Bug Fixes
